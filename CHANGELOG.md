@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+## 1.0.10 - 2026-12-20
+
+### Changed
+
+- Run the package build, tests, and DocC on Xcode 27.3 in GitHub Actions.
+- Update the issue intake workflow to `actions/github-script@v9` for Node.js 24.
+
+## Changes through 1.0.9
+
 ### Added
 
 - Native Swift Charts-first wrappers for bar, histogram, line, quad-curve, and range charts.

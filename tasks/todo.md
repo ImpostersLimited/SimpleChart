@@ -1,5 +1,26 @@
 # Active Todo
 
+## Patch Release 1.0.10 - 2026-12-20
+
+- [x] Fetch `origin/main` and tags, confirm `1.0.9` is the latest package tag, and check the GitHub Releases history.
+- [x] Review package dependencies, Apple’s Swift Charts updates, and GitHub’s hosted Xcode inventory.
+- [x] Update the CI toolchain and changelog for `1.0.10`.
+- [x] Run the warnings-as-errors build, Swift tests, and DocC locally.
+- [x] Lint both workflows, exercise issue intake scripts with mock GitHub calls, and check relative documentation links.
+- [ ] Verify the hosted build and Codex review, integrate into `main`, and publish the annotated tag and GitHub Release.
+- [ ] Compare the remote tag and `main`, confirm the release, and clean up temporary files.
+
+### Review
+
+- `Package.swift` declares no external dependencies. Apple’s Swift Charts updates and Xcode 27.3 release notes identify no wrapper changes for this patch.
+- Git tracks `1.0.9`, while GitHub last published a Release for `1.0.5`. The patch increment follows the package tags.
+- Track delivery in the pull request because issue intake automatically assigns new issues and adds them to a project.
+- GitHub’s hosted Xcode 27.3 alias resolves to build `27C47`, the same build Apple lists as the public release.
+- GitHub retired Node.js 20 for Actions. Upgrade the issue intake action to v9 for Node.js 24 and verify its scripts without running the live routing workflow.
+- Local Xcode 27.3 passed the warnings-as-errors build, all 78 tests, and DocC. DocC also compiles the legacy tests, which exercise deprecated APIs.
+- Actionlint 1.7.12 validated both workflows. Mock GitHub calls covered issue events and manual collection. All 34 relative documentation paths checked resolved.
+- Record hosted CI, Codex review, and delivery in the [release pull request](https://github.com/ImpostersLimited/SimpleChart/pulls?q=is%3Apr+head%3Acodex%2Fsimplechart-1.0.10).
+
 ## Routine Maintenance Release 1.0.9 - 2026-10-27
 
 - [x] Confirm release tag, clean sibling main, and hosted stable Xcode availability
